@@ -28,6 +28,14 @@ RBMK panel, hover/glow treatment, source-build badge, and a license footer. The
 readable copy is `src/MainMenu.lua`; keep it in sync when changing the place in
 Studio. Game mechanics and the camera fly-through are unchanged.
 
+## Contributors
+
+The Unit 4 includes contributions from people beyond Canyon Lake Labs.
+Original modelling and programming are credited to Delw2304; community members
+also contributed models, scripts, testing, and feedback. Third-party components
+such as Adonis Admin in some historical backups remain under their own licenses.
+See [CONTRIBUTORS.md](CONTRIBUTORS.md) for the current record.
+
 ## License
 
 Original Canyon Lake Labs material is licensed under **The Canyon Lake Labs

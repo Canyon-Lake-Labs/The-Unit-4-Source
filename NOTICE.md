@@ -15,7 +15,9 @@ license. Read the whole license before using the place files.
 
 Canyon Lake Labs owns the original Unit 4 game content in this repository,
 including the original place files, scripts, models, UI code, and the Canyon
-Lake Labs name and marks.
+Lake Labs name and marks. The project also contains contributions from other
+people; see [CONTRIBUTORS.md](CONTRIBUTORS.md). Contributions are not relicensed
+beyond the rights their authors granted.
 
 ## Third-party components
 
