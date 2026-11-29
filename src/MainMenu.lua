@@ -78,6 +78,10 @@ title.TextXAlignment = Enum.TextXAlignment.Left
 title.Text = "THE UNIT 4"
 title.ZIndex = 6
 title.Parent = root
+local titleStroke = Instance.new("UIStroke", title)
+titleStroke.Color = ACCENT
+titleStroke.Thickness = 2
+titleStroke.Transparency = 0.62
 
 local titleRule = Instance.new("Frame")
 titleRule.Name = "TitleRule"
@@ -353,6 +357,12 @@ local function layout()
 	end
 end
 layout()
+TweenService:Create(titleRule, TweenInfo.new(2.4, Enum.EasingStyle.Sine, Enum.EasingDirection.InOut, -1, true), {
+	BackgroundTransparency = 0.55,
+}):Play()
+TweenService:Create(brandStroke, TweenInfo.new(3.2, Enum.EasingStyle.Sine, Enum.EasingDirection.InOut, -1, true), {
+	Transparency = 0.45,
+}):Play()
 player:GetAttributeChangedSignal("InterfaceSize"):Connect(function() layout() end)
 
 -- ------------------------------------------------------------------ hard mode, credits, help

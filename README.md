@@ -1,3 +1,13 @@
+<p align="center">
+  <img src="assets/unit4-banner.svg" alt="The Unit 4 — RBMK-1000 control room" width="100%">
+</p>
+
+<p align="center">
+  <strong>Source-available</strong> ·
+  <a href="LICENSE">CLL License 2.0</a> ·
+  Roblox control-room simulator
+</p>
+
 # The Unit 4 Source
 
 Roblox place source for **The Unit 4**, a nuclear power plant control-room
@@ -14,7 +24,9 @@ simulator by Canyon Lake Labs.
 The place files are binary Roblox places. Open them in Roblox Studio to edit or
 publish. The original UI is driven by `StarterPlayer.StarterPlayerScripts.MainMenu`;
 the updated menu adds the CLL identity, animated navigation, live-grid backdrop,
-RBMK panel, and a license/build footer.
+RBMK panel, hover/glow treatment, source-build badge, and a license footer. The
+readable copy is `src/MainMenu.lua`; keep it in sync when changing the place in
+Studio. Game mechanics and the camera fly-through are unchanged.
 
 ## License
 
